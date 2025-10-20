@@ -1,11 +1,5 @@
 # Gr12CAT_Databases
 
-Perfect 👌 — here’s the **complete GitHub-ready `README.md`** for
-**Grade 12 CAT — Databases (Microsoft Access / LibreOffice Base)**, formatted in the same clean professional style as the spreadsheet version and fully **CAPS (NSC 2025)** aligned.
-
-You can copy-paste this directly into a repo named
-`Grade12-CAT-Databases` → `README.md`.
-
 ---
 
 # Grade 12 CAT — Databases (CAPS / NSC)
